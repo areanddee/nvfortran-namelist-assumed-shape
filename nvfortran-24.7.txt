@@ -1,0 +1,12 @@
+== nvfortran 24.7-0 -O0
+stack value 0: assumed shape iostat -1 a -1.0 k -1 | explicit shape iostat 0 a  1.5 k 7
+stack value 2: assumed shape iostat -1 a  1.5 k -1 | explicit shape iostat 0 a  1.5 k 7
+stack value 100: assumed shape iostat 0 a  1.5 k 7 | explicit shape iostat 0 a  1.5 k 7
+== nvfortran 24.7-0 -O2
+stack value 0: assumed shape iostat -1 a -1.0 k -1 | explicit shape iostat 0 a  1.5 k 7
+stack value 2: assumed shape iostat -1 a  1.5 k -1 | explicit shape iostat 0 a  1.5 k 7
+stack value 100: assumed shape iostat 0 a  1.5 k 7 | explicit shape iostat 0 a  1.5 k 7
+== gfortran 11 -O2
+stack value 0: assumed shape iostat 0 a  1.5 k 7 | explicit shape iostat 0 a  1.5 k 7
+stack value 2: assumed shape iostat 0 a  1.5 k 7 | explicit shape iostat 0 a  1.5 k 7
+stack value 100: assumed shape iostat 0 a  1.5 k 7 | explicit shape iostat 0 a  1.5 k 7
