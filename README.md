@@ -45,8 +45,8 @@ is correct.
   gfortran.
 
 ```
-./run.sh                      # nvfortran from PATH
-./run.sh /opt/nvidia/hpc_sdk/Linux_x86_64/26.11/compilers/bin/nvfortran
+bash run.sh                   # nvfortran from PATH
+bash run.sh /opt/nvidia/hpc_sdk/Linux_x86_64/26.11/compilers/bin/nvfortran
 ```
 
 | stack value `v` | nvfortran 26.11 and 24.7, `-O0` and `-O2`: `f (:)` | `f (n)` | gfortran 11: both |
@@ -56,7 +56,7 @@ is correct.
 | 100 | `iostat 0`, `a 1.5 k 7` | `iostat 0`, `a 1.5 k 7` | `iostat 0`, `a 1.5 k 7` |
 
 Expected: `iostat 0, a 1.5, k 7` in every case. The full outputs are in
-`results/`.
+`nvfortran-26.11.txt` and `nvfortran-24.7.txt`.
 
 ## Disassembly
 nvfortran 26.11-0, `-O2`, `objdump -d -r`; 24.7-0 gives the same code.
